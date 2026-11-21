@@ -1,0 +1,9 @@
+so far what is done:
+
+1) AI intergration on explaining 
+
+what is left:
+
+2) emial integration
+3) detection rules for the alerts
+
