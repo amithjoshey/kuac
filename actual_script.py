@@ -122,5 +122,5 @@ print()
 print("---- Ollama's explanation ----")
 print(explanation)
 
-send_email("Kuac" + rule_name, explanation)
+send_email("Kuac " + rule_name, explanation)
 print("mail sent")
