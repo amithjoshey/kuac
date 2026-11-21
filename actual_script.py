@@ -1,7 +1,8 @@
 import requests
 import json
 import os
-from os import load_dotenv
+from dotenv import load_dotenv
+load_dotenv()
 
 ES_URL = "https://localhost:9200"
 API_KEY = os.environ["API_KEY"]
