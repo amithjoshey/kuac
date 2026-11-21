@@ -63,9 +63,11 @@ print("time of execution:", timestamp)
 
 facts =  f"""Rule that fired: {rule_name}
 Program involved: {process}
+command executed by the program involved: {command_line}
 started by: {parent}
 User: {user}
-Computer: {host}"""
+Computer: {host}
+contact: info@ajsecurity.in"""
 
 # building the prompt that gets that explains it in simple terms
 
@@ -92,7 +94,7 @@ How it happened:
 Why it matters:
 <one or two simple sentences, plus what they should do>
 
-In case  of any issues please reach out to info@ajsecurity.in"
+In case  of any issues please reach out to info@ajecurity.in"
 
 Here is what was detected:
 {facts}
