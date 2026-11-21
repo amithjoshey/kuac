@@ -2,6 +2,7 @@ import requests
 import json
 import os
 from dotenv import load_dotenv
+from mailer import send_email
 load_dotenv()
 
 ES_URL = "https://localhost:9200"
@@ -76,7 +77,7 @@ prompt = f"""You are a calm, friendly helper writing to a non-technical person w
 Rules:
 - Simple everyday language, no technical jargon.
 - Keep each section short.
-- Do not add anything outside the three headings include relevant details such as the hostname and username whereever relevant .
+- Do not add anything outside the three headings include relevant details such as the hostname and username whereever relevant and make sure to explain the exact command that was executed.
 
 Always reply in EXACTLY this format, using these three headings and nothing else:
 
@@ -120,3 +121,6 @@ print(facts)
 print()
 print("---- Ollama's explanation ----")
 print(explanation)
+
+send_email("Kuac" + rule_name, explanation)
+print("mail sent")
