@@ -1,0 +1,14 @@
+this is a simple text file to track the changes made on rules:
+
+1) Clicfix using powershell
+
+
+revision 0: event.action: "Process creation" and process.name: ("powershell.exe" or "Powershell.exe") and process.command_line.text: (*$url* or *https* or *Invoke-WebRequest* or *-Uri*)
+
+revision 1: 
+
+
+2) Clicfix usage via browser
+
+revision 0: process.parent.name: ("explorer.exe" or "chrome.exe" or "msedge.exe" or "firefox.exe" or "brave.exe" or "opera.exe") and process.name: ("powershell.exe" or "pwsh.exe" or "cmd.exe" or "conhost.exe" or "mshta.exe" or "curl.exe" or "wscript.exe" or "cscript.exe") and process.command_line: ("*http*" or "*-enc*" or "*-e *" or "*--headless*" or "*iwr*" or "*irm*" or "*iex*" or "*DownloadString*" or "*-w hidden*" or "*-windowstyle h*")
+
