@@ -4,7 +4,7 @@
 
 Kuac watches a Windows computer for the attacks that actually hit ordinary users, such as fake "verify you're human" pages, keyloggers and screen-grabbing scripts, and explains what happened in plain English by email.
 
-> The name comes from my brother's nickname and mine, combined.
+
 
 ---
 
