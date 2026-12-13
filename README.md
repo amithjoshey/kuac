@@ -140,23 +140,7 @@ Each run handles the newest open alert of its type. `script_alerts.py` has a `SE
 | Pipeline | Python (requests, python-dotenv) |
 | Email | Brevo SMTP |
 
-## Limitations
 
-- **It's a lab project.** It has been tested on one Windows machine, not deployed to real users.
-- **Sysmon sees activity, not intent.** It can't observe the Windows functions compiled keyloggers use, so Kuac only catches keyloggers written as PowerShell scripts.
-- **Browser DNS can be invisible.** Browsers that use encrypted DNS (DNS over HTTPS) don't produce Sysmon DNS events.
-- **Some ClickFix variants leave little trace.** If the user opens PowerShell themselves and pastes a command, there's little to detect unless the command makes a network connection or uses obviously suspicious options.
-- **Long scripts are split.** PowerShell logs long scripts in several parts, and an alert may cover only one of them.
-- **Runs are manual.** Each run handles one alert, and the scripts don't yet remember which alerts they've already emailed.
-- **Lab shortcuts.** Certificate checks are turned off for the connection to Elasticsearch, and Defender exclusions were used for the test tools. A real deployment would fix both.
-- **The language model can be wrong.** Its explanation is guidance for the user, not a forensic finding.
-
-## Roadmap
-
-- Test the keylogging rule with Atomic Red Team, and finish the cryptojacking and remote-access detections
-- Process every open alert in one run, and remember which alerts have already been emailed
-- Mark alerts as Acknowledged in Kibana once the email is sent
-- Run automatically on a schedule
 - Rebuild long PowerShell scripts from all their parts before analysis
 - Enrich indicators against free threat-intelligence feeds (abuse.ch)
 - Desktop notifications on the affected computer, in addition to email
