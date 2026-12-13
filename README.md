@@ -72,18 +72,6 @@ Every rule was tested both ways: it fires on the simulated attack, and it stays 
 | Manual Win+R test | A command pasted into the Run dialog, the real ClickFix entry point |
 | Custom collector script | A script that captures the screen, reads the clipboard and gathers system details |
 
-## Results
-
-TODO: add a short summary of what fired and what didn't across your tests, for example "6 of 6 ClickFix test cases detected, 0 false positives on the negative test".
-
-TODO: add redacted screenshots to `docs/images/` and link them here:
-- An alert firing in Kibana
-- A Kuac email as the user receives it
-
-## Example output
-
-TODO: paste one real email Kuac sent during testing (redact names and hostnames). It shows the "what happened / how / why it matters" format better than any description.
-
 ## Repository layout
 
 ```
