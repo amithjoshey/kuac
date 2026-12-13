@@ -88,16 +88,27 @@ TODO: paste one real email Kuac sent during testing (redact names and hostnames)
 
 ```
 kuac/
-├── pipeline/
-│   ├── process_alerts.py   # Sysmon process alerts
-│   ├── script_alerts.py    # PowerShell script alerts
-│   └── mailer.py           # email sending (Brevo SMTP)
 ├── detections/
-│   └── clickfix/           # rules, test evidence and write-up
+│   └── rules.txt                      # detection rule queries
 ├── docs/
-│   └── images/             # screenshots
-├── requirements.txt
-└── .env.example            # settings to copy into your own .env
+│   └── images/
+│       ├── collector-clipboard.jpeg   # clipboard data captured by the test script
+│       ├── collector-screenshot.jpeg  # screenshot captured by the test script
+│       ├── keylogger-email.png        # email Kuac sent for the alert
+│       └── keylogger-siem-alert.png   # the alert in Kibana
+├── learning/                          # step-by-step scripts written while building the pipeline
+│   ├── email_test.py
+│   ├── json_from_ELK_test.py
+│   └── ollama_test.py
+├── pipeline/
+│   ├── mailer.py                      # email sending (Brevo SMTP)
+│   ├── process_alerts.py              # Sysmon process alerts
+│   └── script_alerts.py               # PowerShell script alerts
+├── tests/
+│   └── keylogger.ps1                  # harmless test script that imitates data-stealing malware
+├── .gitignore
+├── README.md
+└── requirements.txt
 ```
 
 ## Running it
