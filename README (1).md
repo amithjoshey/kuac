@@ -37,15 +37,12 @@ flowchart LR
 
 ## Detections
 
-| Threat | Status | Rules | Documentation |
-|---|---|---|---|
-| ClickFix (fake CAPTCHA, paste-and-run) | Done, validated | 4 | [detections/clickfix](detections/clickfix/README.md) |
-| Screen and data collection scripts | Done, alert confirmed | 1 | TODO |
-| Keylogging scripts | Rule written, test pending | 1 | TODO |
-| Cryptojacking | Planned | | |
-| Remote-access takeover (tech-support scams) | Planned | | |
-
-Each detection folder contains the rule queries, an exported rule file for Elastic, the test results, and a write-up of blind spots and false positives.
+| Threat | Status | 
+|---|---|
+| ClickFix (fake CAPTCHA, paste-and-run) | Done, alert confirmed |
+| Screen and data collection scripts | Done, alert confirmed |
+| Keylogging scripts | Planned | 
+| Cryptojacking | Planned |
 
 ## Design decisions
 
@@ -61,8 +58,7 @@ Ollama runs on the same server as the SIEM, so data about the user's computer is
 **Detect behaviour, not file names or indicators.**
 Rules match on what a program does, not on what it is called. Domains and file hashes in threat reports change within days; the behaviour of an attack stays the same across its variants.
 
-**Secrets stay out of the code.**
-API keys and email credentials are read from a `.env` file, which is excluded from Git.
+
 
 ## Testing
 
