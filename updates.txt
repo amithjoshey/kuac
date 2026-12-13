@@ -1,9 +1,0 @@
-so far what is done:
-
-1) AI intergration on explaining 
-2) email flow and sample alert
-what is left:
-
-1) detection rules for the alerts
-2) agentic explanation of the alerts
-3) deciding how to scale the product
