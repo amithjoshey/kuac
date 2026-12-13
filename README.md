@@ -139,8 +139,3 @@ Each run handles the newest open alert of its type. `script_alerts.py` has a `SE
 | Explanation | Ollama, Llama 3.2 |
 | Pipeline | Python (requests, python-dotenv) |
 | Email | Brevo SMTP |
-
-
-- Rebuild long PowerShell scripts from all their parts before analysis
-- Enrich indicators against free threat-intelligence feeds (abuse.ch)
-- Desktop notifications on the affected computer, in addition to email
