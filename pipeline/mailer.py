@@ -14,8 +14,8 @@ SMTP_KEY = os.environ["SMTP_KEY"]
 def send_email(subject,body):
 	msg = EmailMessage()
 	msg["Subject"] = subject
-	msg["From"] = "alerts@ajsecurity.in"
-	msg["To"] = "josheyamith@gmail.com"
+	msg["From"] = "mail@mail.com"
+	msg["To"] = "mail@mail.com"
 	msg.set_content(body)
 	
 	with smtplib.SMTP(SMTP_HOST, SMTP_PORT) as server:
